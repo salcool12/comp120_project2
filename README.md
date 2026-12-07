@@ -47,7 +47,8 @@ The buttons use pull-up resistors, so they read **LOW** when pressed.
 
 ### Hardware Circuit
 
-![Hardware circuit](hardware.jpg)
+<img width="2160" height="2880" alt="image" src="https://github.com/user-attachments/assets/b0d1283b-b34d-4bec-b890-3688cd09f08b" />
+
 
 ## How to Run
 
