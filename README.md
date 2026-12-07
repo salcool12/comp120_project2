@@ -24,8 +24,8 @@ Simon Says is a memory game built with an Arduino Uno. The game flashes a random
 ## Components
 
 - Arduino Uno and breadboard
-- 2 LEDs with 220 Ω resistors
-- 2 push buttons with 1 kΩ pull-up resistors
+- 2 LEDs, each with a resistor
+- 2 push buttons, each with a pull-up resistor
 - 1 piezo buzzer
 - Jumper wires
 
