@@ -1,4 +1,4 @@
-# comp120-capu-project2
+# comp120_project2
 
 # Simon Says – Arduino Memory Game
 
